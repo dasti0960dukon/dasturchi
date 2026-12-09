@@ -1,7 +1,25 @@
-# Doʻkon kassasi (Android)
+# Dasturchi — Offline Android POS
 
-1. github.com da bepul hisob oching va yangi repozitoriya yarating (Private tanlasangiz ham boʻladi).
-2. Shu papkadagi BARCHA fayllarni (.github papkasi bilan) repozitoriyaga yuklang.
-3. Repozitoriyaning "Actions" boʻlimiga kiring, "APK yigʻish" ishi tugashini kuting (5–10 daqiqa).
-4. Tugagach, ish ichidagi "Artifacts" qismidan dokon-kassasi-apk ni yuklab oling, zip ichida app-debug.apk bor.
-5. APKni telefonga yuboring va oching. "Nomaʼlum manbalardan oʻrnatish"ga ruxsat bering.
+Oflayn ishlaydigan savdo va ombor nazorati uchun Android POS ilovasi.
+
+## Xususiyatlar
+
+- Mahsulotlar va kategoriyalar
+- Savat va sotuvlar
+- Ombor qoldig'i
+- Naqd, karta va aralash to'lov
+- Cheklar uchun jurnal
+- Internet talab qilmaydi
+
+## Texnologiyalar
+
+- Kotlin
+- Jetpack Compose
+- Room (SQLite)
+- Material 3
+
+## Ishga tushirish
+
+1. Android Studio yordamida loyihani oching.
+2. Gradle sinxronizatsiyasini bajaring.
+3. Ilovani emulator yoki Android qurilmada ishga tushiring.
